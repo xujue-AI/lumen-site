@@ -1,0 +1,51 @@
+:root {
+  --bg: #faf7f3; --ink: #1f1b2b; --soft: #5f5a6e; --line: #e6e0d8;
+  --card: #ffffff; --accent: #b4562f;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14121d; --ink: #f1ece6; --soft: #a59fb4; --line: #2b2738;
+    --card: #1c1a28; --accent: #f0a77c;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.62 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 5rem 1.5rem 3rem; }
+main.doc { padding-top: 3.5rem; }
+h1 { font-size: 2.6rem; line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 0.75rem; font-weight: 650; }
+main.doc h1 { font-size: 2.1rem; margin: 2rem 0 0.4rem; }
+h2 { font-size: 1.15rem; margin: 3rem 0 0.7rem; letter-spacing: -0.005em; }
+p { margin: 0 0 1rem; }
+a { color: var(--accent); text-underline-offset: 0.18em; }
+code {
+  font: 0.88em ui-monospace, "SF Mono", Menlo, monospace; background: var(--card);
+  border: 1px solid var(--line); border-radius: 6px; padding: 0.08em 0.35em; overflow-wrap: anywhere;
+}
+.hero { text-align: center; }
+.hero img { width: 128px; height: 128px; display: block; margin: 0 auto 1.5rem; }
+.lead { font-size: 1.2rem; color: var(--soft); margin: 0 auto; max-width: 32rem; }
+.cards { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.75rem; }
+.cards li, .summary {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.15rem;
+}
+.cards strong { display: block; margin-bottom: 0.15rem; }
+.cards span, .note, .date { color: var(--soft); }
+.after { margin-top: 1rem; }
+.summary { margin: 0 0 1rem; }
+.summary p { margin: 0; }
+.date { margin: 0 0 2rem; }
+.back { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--soft); text-decoration: none; font-size: 0.95rem; }
+.back img { width: 28px; height: 28px; }
+main.doc ul { margin: 0 0 1rem; padding-left: 1.2rem; }
+main.doc li { margin-bottom: 0.45rem; }
+footer {
+  max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.5rem 4rem;
+  border-top: 1px solid var(--line); color: var(--soft); font-size: 0.95rem;
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; justify-content: space-between;
+}
+footer nav { display: flex; gap: 1.25rem; }
