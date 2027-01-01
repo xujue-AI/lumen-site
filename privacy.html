@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: Lumen for Mac</title>
+<meta name="description" content="How the Lumen Mac app handles your photos, your Google account data and your sign-ins.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="doc">
+  <a class="back" href="./"><img src="icon.svg" alt="" width="28" height="28">Lumen</a>
+  <h1>Privacy policy</h1>
+  <p class="date">Effective January 1, 2027</p>
+
+  <div class="summary">
+    <p>Lumen is a Mac app that shows you your own photos. It reads them from the services you connect, keeps everything on your Mac, and sends nothing to the developer or to anyone else. There is no Lumen server, no analytics, no advertising and no tracking.</p>
+  </div>
+
+  <h2>What Lumen accesses</h2>
+  <p>Lumen only reads. It cannot change, move, share or delete anything in your accounts.</p>
+  <ul>
+    <li><strong>Google Photos.</strong> Lumen uses Google's Photos Picker (<code>photospicker.mediaitems.readonly</code>). You choose photos on Google's own page, and Lumen receives only the photos you pick, with their file name, type, date, dimensions and camera details such as the camera model. It cannot see the rest of your library.</li>
+    <li><strong>Google Drive.</strong> Lumen uses read-only Drive access (<code>drive.readonly</code>) to list your drives, folders and image files, including items shared with you, and to download the pictures you view. For each image it reads the name, type, size, dates, dimensions and camera details such as the camera model and exposure. Google grants this permission for all of your Drive files, but Lumen only requests folders and images.</li>
+    <li><strong>Plex and Immich.</strong> If you connect a Plex or Immich server, Lumen reads the photo libraries, albums and pictures on that server.</li>
+  </ul>
+  <p>Lumen does not read your contacts, email, calendar or any other account data, and it does not receive your password for any service. You sign in on each service's own page in your browser.</p>
+
+  <h2>How your data is used</h2>
+  <p>Your photos and their details are used for one purpose: to display them to you in Lumen's library, viewer and slideshow on your Mac.</p>
+
+  <h2>Where your data is kept</h2>
+  <ul>
+    <li><strong>Photos you pick from Google Photos</strong> are copied to your Mac, in <code>~/Library/Application Support/Lumen/Google Photos</code>, so they stay available after Google's temporary links expire.</li>
+    <li><strong>Pictures you view from other sources</strong> are held in a size-limited cache on your Mac, in <code>~/Library/Caches/app.lumen.viewer</code>. Older pictures are removed automatically when the cache is full.</li>
+    <li><strong>Sign-in tokens, the Google client secret and the Immich API key</strong> are stored only in your Mac's Keychain. They are never written to log files.</li>
+    <li><strong>Your settings</strong>, such as slideshow timing, are stored in the app's preferences on your Mac.</li>
+  </ul>
+
+  <h2>Who your data is shared with</h2>
+  <p>No one. Lumen talks directly from your Mac to the services you connect, over encrypted connections, and each sign-in token is sent only to the service it belongs to. The developer does not receive, store or have any access to your photos, your account details or how you use the app. Your data is not sold, not used for advertising, and not used to train AI or machine learning models.</p>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>Lumen's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Removing your data and access</h2>
+  <ul>
+    <li><strong>Sign out</strong> in Lumen under Settings, then Accounts. This deletes the sign-in from your Keychain. For Google, Lumen also asks Google to revoke its access once you have signed out of both Google Photos and Google Drive.</li>
+    <li><strong>Remove Lumen's access from Google's side</strong> at any time in your Google Account under <a href="https://myaccount.google.com/connections">third-party apps and services</a>.</li>
+    <li><strong>Delete saved copies</strong> by moving an album to the Trash in Lumen, or by deleting the folders listed above. This never affects the originals in your accounts.</li>
+  </ul>
+
+  <h2>This website</h2>
+  <p>This site is hosted on GitHub Pages. It sets no cookies and runs no scripts of its own. GitHub may record technical details of visits, such as IP addresses, as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be raised on the <a href="https://github.com/xujue-AI/lumen-site/issues">project's issue page</a>, or sent to the support email shown on Google's sign-in screen for Lumen.</p>
+</main>
+<footer>
+  <span>Lumen for Mac</span>
+  <nav>
+    <a href="./">Home</a>
+    <a href="https://github.com/xujue-AI/lumen-site/issues">Contact</a>
+  </nav>
+</footer>
+</body>
+</html>
